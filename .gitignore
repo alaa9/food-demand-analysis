@@ -1,0 +1,15 @@
+# البيانات لا تُرفع إلى GitHub
+data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# النظام والمحرر
+.DS_Store
+Thumbs.db
+.vscode/
