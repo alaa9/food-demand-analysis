@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "data-analysis-jupyter": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "computedHash": "6917cef079e84cec758a50a045ea83e46f442286e23b42457a68a73e435832a1",
+      "skillPath": "data-analysis-jupyter/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github"
+    },
+    "time-series-analysis": {
+      "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+      "computedHash": "0222673a62f5f46c6e04d21eb12b62c03c16e866d38113f2b3e5ceca04dc6766",
+      "skillPath": "03-data-analysis-investigation/time-series-analysis/SKILL.md",
+      "source": "nimrodfisher/data-analytics-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
